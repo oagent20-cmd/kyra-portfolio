@@ -1,17 +1,17 @@
 import React, { useEffect, useRef, useState } from "react";
 import { PhoneMissed, Filter, Mic, TerminalSquare, Globe, Target, CalendarClock, RefreshCcw, ArrowRight, Workflow, CheckCircle2, X, ZoomIn, Play } from "lucide-react";
-import leadCaptureImg from "container:///mnt/data/src/assets/c3b284e067e8bc9e-img-u7531840155757141739-3.png";
-import smsConsentImg from "container:///mnt/data/src/assets/5c25d1ccd8d2ffea-img-u7531840155757141739-1.png";
-import verifiedLocalImg from "container:///mnt/data/src/assets/242d16799d43f3e0-maya_verified_cropped_blurred.png";
-import zaaPipelineImg from "container:///mnt/data/src/assets/da2627cde77a0942-img-u7531845386663126834-4.png";
-import zaaSmsImg from "container:///mnt/data/src/assets/64fc8e56fcb1c7e4-img-u7531845386663126834-2.png";
-import zaaWaitImg from "container:///mnt/data/src/assets/d7b2fe4fbc695602-img-u7531845386663126834-3.png";
-import zaaBranchingImg from "container:///mnt/data/src/assets/161c7af850886afb-img-u7531845386663126834-5.png";
-import zaaMaterialImg from "container:///mnt/data/src/assets/75eb2ef547bd3445-img-u7531845386663126834-6.png";
-import zaaRanImg from "container:///mnt/data/src/assets/c81e934c7a6254a9-img-u7531845386663126834-1.png";
-import mayaVideoUrl from "container:///mnt/data/src/assets/84ae6b6633c20a90-Maya_Training_60s.mp4";
-import workflowsVideoUrl from "container:///mnt/data/src/assets/32f16170eb4035a0-Workflows_Recording.mp4";
-import leadRecoveryWorkflowsVideoUrl from "container:///mnt/data/src/assets/850ed80a0f4f036d-Lead_Recovery_Workflows.mp4";
+import leadCaptureImg from "/assets/c3b284e067e8bc9e-img-u7531840155757141739-3.png";
+import smsConsentImg from "/assets/5c25d1ccd8d2ffea-img-u7531840155757141739-1.png";
+import verifiedLocalImg from "/assets/242d16799d43f3e0-maya_verified_cropped_blurred.png";
+import zaaPipelineImg from "/assets/da2627cde77a0942-img-u7531845386663126834-4.png";
+import zaaSmsImg from "/assets/64fc8e56fcb1c7e4-img-u7531845386663126834-2.png";
+import zaaWaitImg from "/assets/d7b2fe4fbc695602-img-u7531845386663126834-3.png";
+import zaaBranchingImg from "/assets/161c7af850886afb-img-u7531845386663126834-5.png";
+import zaaMaterialImg from "/assets/75eb2ef547bd3445-img-u7531845386663126834-6.png";
+import zaaRanImg from "/assets/c81e934c7a6254a9-img-u7531845386663126834-1.png";
+import mayaVideoUrl from "/assets/84ae6b6633c20a90-Maya_Training_60s.mp4";
+import workflowsVideoUrl from "/assets/32f16170eb4035a0-Workflows_Recording.mp4";
+import leadRecoveryWorkflowsVideoUrl from "/assets/850ed80a0f4f036d-Lead_Recovery_Workflows.mp4";
 
 const skills = ["Tracking", "Compliance", "Automation", "AI Voice", "Analytics", "Funnels", "Work Orders"];
 
